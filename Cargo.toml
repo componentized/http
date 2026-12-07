@@ -46,7 +46,7 @@ wac-graph = "0.12"
 wasmtime = { version = "51", features = ["component-model-async"] }
 wasmtime-wasi = { version = "51", features = ["p3"] }
 wasmtime-wasi-http = { version = "51", default-features = false, features = ["p3", "component-model-async"] }
-wit-bindgen = "0.63.0"
+wit-bindgen = "0.64.0"
 
 [profile.release]
 opt-level = "s"
