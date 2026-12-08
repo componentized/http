@@ -18,7 +18,7 @@ handler = []
 http-utils = { workspace = true }
 # without std, see crates/wasip3-rt
 wasip3-rt = { workspace = true }
-wit-bindgen = { version = "0.63.0", default-features = false, features = ["macros", "realloc", "async"] }
+wit-bindgen = { version = "0.64.0", default-features = false, features = ["macros", "realloc", "async"] }
 
 [dev-dependencies]
 test-harness = { workspace = true }
