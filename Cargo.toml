@@ -43,9 +43,9 @@ test-harness = { path = "./crates/test-harness" }
 wasip3-rt = { path = "./crates/wasip3-rt" }
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync"] }
 wac-graph = "0.12"
-wasmtime = { version = "51", features = ["component-model-async"] }
+wasmtime = { version = "52", features = ["component-model-async"] }
 wasmtime-wasi = { version = "51", features = ["p3"] }
-wasmtime-wasi-http = { version = "51", default-features = false, features = ["p3", "component-model-async"] }
+wasmtime-wasi-http = { version = "52", default-features = false, features = ["p3", "component-model-async"] }
 wit-bindgen = "0.64.0"
 
 [profile.release]
